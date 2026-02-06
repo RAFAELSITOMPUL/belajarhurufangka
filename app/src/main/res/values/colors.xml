@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_orange">#FF9800</color>
+    <color name="primary_pink">#E91E63</color>
+    <color name="primary_yellow">#FBC02D</color>
+
+    <color name="bg_huruf">#E3F2FD</color>
+    <color name="bg_angka">#FFF9C4</color>
+    <color name="bg_game">#F3E5F5</color>
+
+    <color name="star_gold">#FFD600</color>
+</resources>

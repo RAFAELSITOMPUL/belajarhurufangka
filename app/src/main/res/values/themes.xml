@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BelajarHurufAngka" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorSecondary">@color/primary_pink</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/primary_blue</item>
+    </style>
+
+    <style name="Theme.BelajarHurufAngka" parent="Base.Theme.BelajarHurufAngka" />
+
+    <!-- Theme Pastel -->
+    <style name="Theme.BelajarHurufAngka.Pastel" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#B39DDB</item>
+        <item name="colorSecondary">#F48FB1</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">#B39DDB</item>
+    </style>
+</resources>

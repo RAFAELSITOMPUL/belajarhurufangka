@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Belajar Huruf &amp; Angka</string>
+    <string name="title_huruf">Belajar Huruf</string>
+    <string name="title_angka">Belajar Angka</string>
+    <string name="title_game">Main Game</string>
+    <string name="congrats">Selamat! 🎉</string>
+    <string name="reward_msg">Kamu mendapatkan bintang baru!</string>
+    <string name="back_to_menu">Kembali ke Menu</string>
+    <string name="question_format">Mana yang huruf %s?</string>
+    <string name="score_format">Bintang: %d</string>
+
+    <string name="title_setting">Pengaturan Grafik</string>
+    <string name="theme_color">Tema Warna</string>
+    <string name="theme_bright">Cerah</string>
+    <string name="theme_pastel">Pastel</string>
+    <string name="animation">Animasi</string>
+    <string name="enable_animation">Hidupkan Animasi</string>
+    <string name="sound_effect">Efek Suara</string>
+    <string name="enable_sound">Hidupkan Suara</string>
+    <string name="img_resolution">Resolusi Gambar</string>
+    <string name="anim_speed">Kecepatan Animasi</string>
+    <string name="btn_save">Simpan</string>
+</resources>

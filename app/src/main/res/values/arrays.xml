@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="resolution_options">
+        <item>Rendah</item>
+        <item>Sedang</item>
+        <item>Tinggi</item>
+    </string-array>
+
+    <string-array name="speed_options">
+        <item>Lambat</item>
+        <item>Normal</item>
+        <item>Cepat</item>
+    </string-array>
+</resources>
